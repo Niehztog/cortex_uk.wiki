@@ -13,7 +13,7 @@ Welcome to the **CORTEX project** and thank you for your interest in learning mo
 * Automatically sends a confirmation E-Mail to new participants
 * Manually sending E-Mails to one or more participants, for example as an appointment reminder or for rescheduling
 
-The software is divided into two main parts, a public part which is intended for experiment participants and a secret part where you can setup and configure experiments and the software behaviour.
+The software is divided into two main parts, a public part which is intended for experiment participants and a hidden part which is only visible to users with a special password, where you can setup and configure experiments and the software behaviour.
 
 # 3 Public pages for participants
 ## 3.1 Main screen
@@ -51,3 +51,25 @@ The form could for example look like this, depending on what data fields you wis
 
 Once the participants clicks the "Anmelden" button, a confirmation E-Mail, which also can be designed in the administration backend, will automatically be send to his or her E-Mail address.
 His or her jurney through CORTEX is now finished and he or she can happily look forward for experiencing how it feels like to participate in your study.
+
+# 4 Hidden pages for administration
+Once you click on the link labeled "Administeration", a dialog box will pop up, asking you for your user credentials. This is the barrier, which prevents random site visitors from viewing the restricted administration backend of **CORTEX**. Once you've entered correct user credentials, the menu bar described in 1) will expand, offering a few more options:
+![extended menu bar](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/menu_bar_administration.png)
+
+The menu labeled **"Administration"** offers you options to add, delete and view experiments, configure how and when appointsments are scheduled and shows you a list of participants who already signed up.
+
+The menu labeled **"Versuchspersonen"** offers a table listing all participants who ever signed up with the ability to delete participant entries or to send them an E-Mail. You can either get a complete list over all experiments or a filtered list showing only participants for the selected experiment.
+
+The menu labeled **"Labore"** offers you options to add, delete and view rooms in your institution which are meant for experiments. For each room you can confiure an address, the rooms capacity and working hours.
+
+## 4.1 Managing Experiments 
+![add experiment - meta data](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/add_experiment_meta_data.png)
+
+![add experiment - scheduling options (automatic)](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/add_experiment_scheduling_options_automatic.png)
+
+![add experiment - scheduling options (manual)](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/add_experiment_scheduling_options_manual.png)
+
+![add experiment - participant data](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/add_experiment_participant_data.png)
+
+## 4.2 Managing Participants
+## 4.3 Managing Rooms
