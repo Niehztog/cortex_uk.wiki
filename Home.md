@@ -29,7 +29,7 @@ Once you click on an experiment, a detail screen like the following will open:
 This screen presents all details which you provide in the configuration backend to best describe what exactly you plan, as well as contect details, information about possible rewards to attract more participants, room and location information and a timetable with open timeslots for participation.
 Once a participant clicks on one of the timeslots, a short confirmation dialog will pop up, asking the participant to confirm his or her intention to participate in the experiment on the given date and time. Once he or she confirmes, another page will open, presenting privacy and data protection statements, which also has to be accepted by a button click in order to proceed.
 
-#4 Experiment signup form
+# 4 Experiment signup form
 After confirming the privacy statement the participant will be asked to enter his personal and contact details in a short form. In the administrator backend, you can choose which data exactly will be asked of the participant here.
 Possible fields are:
 * name
