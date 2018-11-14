@@ -83,17 +83,32 @@ While the fields about the experiment, investigator and location should be self-
 
 The following section shows the two different scheduling options of an experimant and explains how to use them properly. The two options are called _"Automatisch"_ and _"Manuell"_. _"Automatisch"_ means that CORTEX will automatically compute open time slots, depending on experiment start and end dates, experiment duration and room working hours. _"Manuell"_ means that you have to specify every single time slot manually in a later step. While this is more monotonous work for you to do, it gives you more detailed control over the time slots.
 _**Important:**_ Pay attention to which of both tabs you leave "active" before saving the new experiment, as the currently selected tab will influence which of both options are active for the experiment.
+Both scheduling options allow you to specify the duration of an experiment session for one participant (_"Sitzungsdauer"_) in minutes and the decision whether you want your experiment to be publically displayed in the list of experiments or if it should be hidden and only be accesible through a special link you will provide to selected people only (_"In Liste anzeigen"_).
+
 
 ![add experiment - scheduling options (automatic)](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/add_experiment_scheduling_options_automatic.png)
 
 This image shows the automatic scheduling options. You have to select a room in the field _"Labore"_. This is important, because without it you won't be able to save your experiment. In order to be able to select a room, you first have to add a new room in the corresponding section _"Labore"_ in the extended menu bar.
 Furthermore you can specify the start and end dates of the experiment. This will influence the open time slot calculation. Only timeslots between these two dates will be offered to participants.
-In the field _"Maximale Anzahl VP"_ you should specify the maximum total amount of people you would like to participate. After that amount of participants you specified here have signed up, no further time slots will be offered. "Max. Zahl gleichzeitiger Sitzungen" is the field where you specify how many participants should appear for your experiment at the same time. This value depends on how many participation spots you can offer in your rooms (limited for example by the amount of available desktop computers for digital experiments). The value influences how many free simultaneous time slots will be offered to participants. Once all simultaneous time slots have been taken, no further signups will be accepted for that timeslot.
+In the field _"Maximale Anzahl VP"_ you should specify the maximum total amount of people you would like to participate. After that amount of participants you specified here have signed up, no further time slots will be offered. "Max. Zahl gleichzeitiger Sitzungen" is the field where you specify how many participants should appear for your experiment at the same time. This value depends on how many participation spots you can offer in your rooms (limited for example by the amount of available desktop computers for digital experiments). The value influences how many free simultaneous time slots will be offered to participants. Once all simultaneous time slots have been taken, no further signups will be accepted for that timeslot. After you have saved your new experiment, the automatic timeslots will only be visible as options for new participants the the experiment signup process explained above. They will at first not appear in the tab _"Termine"_ in the administration details view of the experiment. Only after participants have signed up for an automatic time slot, the time slot will appear in the administration backend.
 
 
 ![add experiment - scheduling options (manual)](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/add_experiment_scheduling_options_manual.png)
 
+This image shows the manual scheduling options. You are asked to specify this three settings:
+* On which days time slots will be offered to participants (_"Tage"_)
+* At which times (on the above days) time slots will be offered to participants (_"Sessions"_)
+* How many participants can participate simultaneously at the same time (_"Max. Zahl an VPs pro Session"_).
+Depending on the choices you make here, manual time slots will be inserted for the experiment. This "manual" time slots are independent of any room or working hours you might have configured. They give you more detailed control over the time slots you wish to offer. After you have saved your new experiment, the created manual timeslots will be visible in the tab _"Termine"_ in the administration details view of the experiment.
+
+
 ![add experiment - participant data](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/add_experiment_participant_data.png)
+
+In the section labelled _"Angaben der Versuchspersonen"_ you will be able to specify which data fields new participants have to provide in order to sign up for your experiments. This refers to the signup form explained in 3.3). Some of the fields will offer a small dropdown option after you select them.
+
+![add experiment - participant data field selection](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/add_experiment_participant_data_field_selection.png)
+
+The dropdown contains only of two options: an empty line and a line with a star. Choose the empty line to offer the data field to the participant as optional. The participant may fill it out, but can also leave it blank. Choose the star to indicate that filling out the data field is mandatory. Your participant will not be able to complete his experiment signup before he fills this field.
 
 ## 4.2 Managing participants
 ## 4.3 Managing rooms
