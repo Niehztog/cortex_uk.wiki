@@ -110,5 +110,7 @@ In the section labelled _"Angaben der Versuchspersonen"_ you will be able to spe
 
 The dropdown contains only of two options: an empty line and a line with a star. Choose the empty line to offer the data field to the participant as optional. The participant may fill it out, but can also leave it blank. Choose the star to indicate that filling out the data field is mandatory. Your participant will not be able to complete his experiment signup before he fills this field.
 
+Once you are donw with specifications for your new experiment click the button _"Experiment hinzufügen"_ on the bottom of the page. The new experiment will then be saved. However, it will not be shown to site visitors until it is enabled, as explained in the following section.
+
 ## 4.2 Managing participants
 ## 4.3 Managing rooms
