@@ -82,7 +82,7 @@ While the fields about the experiment, investigator and location should be self-
 
 
 The following section shows the two different scheduling options of an experimant and explains how to use them properly. The two options are called _"Automatisch"_ and _"Manuell"_. _"Automatisch"_ means that CORTEX will automatically compute open time slots, depending on experiment start and end dates, experiment duration and room working hours. _"Manuell"_ means that you have to specify every single time slot manually in a later step. While this is more monotonous work for you to do, it gives you more detailed control over the time slots.
-_**Important:**_ Pay attention on which of both tabs you leave "active" before saving the new experiment, as the currently selected tab will influence which of both options are active for the experiment.
+_**Important:**_ Pay attention to which of both tabs you leave "active" before saving the new experiment, as the currently selected tab will influence which of both options are active for the experiment.
 
 ![add experiment - scheduling options (automatic)](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/add_experiment_scheduling_options_automatic.png)
 
