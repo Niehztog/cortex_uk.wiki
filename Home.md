@@ -1,6 +1,6 @@
 # 1 Introduction
 Welcome to the **CORTEX project** and thank you for your interest in learning more about it. In this small introduction I will give a short overview over the main purpose this software serves and the main software functionalities.
-"CORTEX" is an abbreviation for **"COmputer-aided Registration Tool for EXperiments"**. With CORTEX you offer potential participants a platform for signing up as a testperson for your scientific experiments. CORTEX is designed to assist you in presenting short descriptions of your experiments, offering a timetable where potential participants can choose their best suiting timeslots for participation and with basic E-Mail communication with your participants.
+**"CORTEX"** is an abbreviation for **"COmputer-aided Registration Tool for EXperiments"**. With **CORTEX** you offer potential participants a platform for signing up as a testperson for your scientific experiments. **CORTEX** is designed to assist you in presenting short descriptions of your experiments, offering a timetable where potential participants can choose their best suiting timeslots for participation and with basic E-Mail communication with your participants.
 
 # 2 Feature overview:
 * Offers an overview of running experiments
