@@ -113,5 +113,15 @@ The dropdown contains only of two options: an empty line and a line with a star.
 
 Once you are done with specificating your new experiment, click the button _"Experiment hinzufügen"_ on the bottom of the page. The new experiment will then be saved. However, it will not be shown to site visitors until it is enabled, as explained in the following section.
 
+
+![edit experiment - overview](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_experiment_overview.png)
+
+
+![edit experiment - participants](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_experiment_participants.png)
+
+
+![edit experiment - time slots and signups](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_experiment_timeslots_and_signups.png)
+
+
 ## 4.2 Managing participants
 ## 4.3 Managing rooms
