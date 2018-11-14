@@ -99,6 +99,7 @@ This image shows the manual scheduling options. You are asked to specify this th
 * On which days time slots will be offered to participants (_"Tage"_)
 * At which times (on the above days) time slots will be offered to participants (_"Sessions"_)
 * How many participants can participate simultaneously at the same time (_"Max. Zahl an VPs pro Session"_).
+
 Depending on the choices you make here, manual time slots will be inserted for the experiment. This "manual" time slots are independent of any room or working hours you might have configured. They give you more detailed control over the time slots you wish to offer. After you have saved your new experiment, the created manual timeslots will be visible in the tab _"Termine"_ in the administration details view of the experiment.
 
 
