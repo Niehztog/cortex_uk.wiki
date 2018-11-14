@@ -49,27 +49,51 @@ Possible fields are:
 The form could for example look like this, depending on what data fields you wish to ask of the participant:
 ![experiment signup form](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/experiment_signup_form.png)
 
-Once the participants clicks the "Anmelden" button, a confirmation E-Mail, which also can be designed in the administration backend, will automatically be send to his or her E-Mail address.
+Once the participants clicks the _"Anmelden"_ button, a confirmation E-Mail, which also can be designed in the administration backend, will automatically be send to his or her E-Mail address.
 His or her jurney through CORTEX is now finished and he or she can happily look forward for experiencing how it feels like to participate in your study.
 
 # 4 Hidden pages for administration
-Once you click on the link labeled "Administeration", a dialog box will pop up, asking you for your user credentials. This is the barrier, which prevents random site visitors from viewing the restricted administration backend of **CORTEX**. Once you've entered correct user credentials, the menu bar described in 1) will expand, offering a few more options:
+Once you click on the link labeled _"Administration"_, a dialog box will pop up, asking you for your user credentials. This is the barrier, which prevents random site visitors from viewing the restricted administration backend of **CORTEX**. Once you've entered correct user credentials, the menu bar described in 1) will expand, offering a few more options:
+
 ![extended menu bar](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/menu_bar_administration.png)
 
-The menu labeled **"Administration"** offers you options to add, delete and view experiments, configure how and when appointsments are scheduled and shows you a list of participants who already signed up.
+The menu labeled _**"Administration"**_ offers you options to add, delete and view experiments, configure how and when appointsments are scheduled and shows you a list of participants who already signed up.
 
-The menu labeled **"Versuchspersonen"** offers a table listing all participants who ever signed up with the ability to delete participant entries or to send them an E-Mail. You can either get a complete list over all experiments or a filtered list showing only participants for the selected experiment.
+The menu labeled _**"Versuchspersonen"**_ offers a table listing all participants who ever signed up with the ability to delete participant entries or to send them an E-Mail. You can either get a complete list over all experiments or a filtered list showing only participants for the selected experiment.
 
-The menu labeled **"Labore"** offers you options to add, delete and view rooms in your institution which are meant for experiments. For each room you can confiure an address, the rooms capacity and working hours.
+The menu labeled _**"Labore"**_ offers you options to add, delete and view rooms in your institution which are meant for experiments. For each room you can confiure an address, the rooms capacity and working hours.
 
-## 4.1 Managing Experiments 
+## 4.1 Managing experiments 
+In order to create, edit or delete an experiment, hover your mouse cursor over the menu entry _"Administration"_. The menu will have entries for editing existing experiments on top, and one option for creating a new experiment labeled _"Experiment hinzufügen"_ on the bottom.
+
+### 4.1.1 Adding a new experiment
+If you click on _"Experiment hinzufügen"_, a form for specification of experiment details is displayed. The form consists of three main parts:
+* Experiment meta data
+* Scheduling options
+* Data fields to request from participants upon signup
+
+**Next to some of the form fields you will find little blue info icons ![("i")](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/src/public/images/info.gif). Hover the mouse over the info icon to see a small description of the meaning of that field next to it.**
+
+
 ![add experiment - meta data](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/add_experiment_meta_data.png)
 
+This image shows the section for specifying information about the experiment like name, description and location, the investigator (you), contact options and an E-Mail template. On top you will also find an option to copy data from an old experiment (_"Daten kopieren von"_). This option can be ignored as it is not important. It can however be used to speed up the creation process a little for experiments which are similar to an old one, like for example a set of studies belonging to the same topic.
+While the fields about the experiment, investigator and location should be self-explanatory, the E-Mail template labeled _"Bestätigungsemail"_ might need a bit of further explanation. In this textbox you can specify the E-Mail which will automatically be send out to new participants upon signup. On the left hand side below the field name "Bestätigungsemail" you will find a short list of placeholders like _"!liebe/r!"_, _"!vp_vorname!"_, _"!vp_nachname!"_, _"!termin!"_. Place the text cursor somewhere in your E-Mail template and click one of the placeholder names in order to have it inserted right at the cursor position. Before the confirmation E-Mail is send, all placeholders in your E-Mail will automatically be replaced by their corresponding, concrete value. For example _"!liebe/r!"_ will be replaced with a (gender specific) salutation, _"!vp_vorname!"_ and _"!vp_nachname!"_ will be replaced with the participants name and _"!termin!"_ will be replaced with the time and date the participant signed up for. This way you can click together an individualized E-Mail for your participants.
+
+
+The following section shows the two different scheduling options of an experimant and explains how to use them properly. The two options are called _"Automatisch"_ and _"Manuell"_. _"Automatisch"_ means that CORTEX will automatically compute open time slots, depending on experiment start and end dates, experiment duration and room working hours. _"Manuell"_ means that you have to specify every single time slot manually in a later step. While this is more monotonous work for you to do, it gives you more detaield control over the time slots.
+_**Important:**_ Pay attention on which of both tabs you leave "active" before saving the new experiment, as the currently selected tab will influence which of both options are active for the experiment.
+
 ![add experiment - scheduling options (automatic)](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/add_experiment_scheduling_options_automatic.png)
+
+This image shows the automatic scheduling options. You have to select a room in the field _"Labore"_. This is important, because without it you won't be able to save your experiment. In order to be able to select a room, you first have to add a new room in the corresponding section _"Labore"_ in the extended menu bar.
+Furthermore you can specify the start and end dates of the experiment. This will influence the open time slot calculation. Only timeslots between these two dates will be offered to participants.
+In the field _"Maximale Anzahl VP"_ you should specify the maximum total amount of people you would like to participate. After that amount of participants you specified here have signed up, no further time slots will be offered. "Max. Zahl gleichzeitiger Sitzungen" is the field where you specify how many participants should appear for your experiment at the same time. This value depends on how many participation spots you can offer in your rooms (limited for example by the amount of available desktop computers for digital experiments). The value influences how many free simultaneous time slots will be offered to participants. Once all simultaneous time slots have been taken, no further signups will be accepted for that timeslot.
+
 
 ![add experiment - scheduling options (manual)](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/add_experiment_scheduling_options_manual.png)
 
 ![add experiment - participant data](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/add_experiment_participant_data.png)
 
-## 4.2 Managing Participants
-## 4.3 Managing Rooms
+## 4.2 Managing participants
+## 4.3 Managing rooms
