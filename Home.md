@@ -135,6 +135,9 @@ You can view, edit and delete the participant's the data here. In case someone r
 The following image shows an overview over all timeslots and signups for the current experiment. You can reach it by clicking on the thrid tab labelled _"Termine"_.
 ![edit experiment - time slots and signups](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_experiment_timeslots_and_signups.png)
 
+There are a few buttons for adapting the view of the timetable available. With the two small arrows in the upper left corner you can navigate forward and backwards in time. The three buttons in the upper right corner control whether you see a whole month, a whole week or just one day. Timeslots in this timetable view are not clickable. Depending on the scheduling option you've set for the experiment (automatic or manual), this timetable will show either only signups (automatic scheduling) or manually added timeslots (open or occupied, manual scheduling)
+Below the timetable you will see a textual representation of all timeslots and signups. Only automatically allocated appointments will have a location in the column _"Ort"_. Signups for manually created timeslots dn't have a location assigned.
+
 
 ## 4.2 Managing participants
 ## 4.3 Managing rooms
