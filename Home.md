@@ -1,22 +1,40 @@
 **Table of contents**
 1 Introduction
+
 2 Feature overview
+
 3 Public pages for participants
+
 3.1 Main screen
+
 3.2 Experiment details
+
 3.3 Experiment signup form
+
 4 Hidden pages for administration
+
 4.1 Managing experiments
+
 4.1.1 Adding a new experiment
+
 4.1.2 Editing an existing experiment
+
 4.1.3 Managing an experiment's participants
+
 4.1.4 Managing an experiment's timetable
+
 4.2 Managing participants
+
 4.3 Managing rooms
+
 4.3.1 Adding or editing a room
+
 4.3.2 Managing a room's working hours
+
 4.3.3 Viewing all experiments assigned to a room
+
 5 Conclusion
+
 
 # 1 Introduction
 Welcome to the **CORTEX project** and thank you for your interest in learning more about it. In this small introduction I will give a short overview over the main purpose this software serves and the main software functionalities.
