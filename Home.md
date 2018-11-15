@@ -142,8 +142,24 @@ In case you selected the manual scheduling option for your experiment, another b
 
 ![add manual timeslot](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/add_manual_timeslot.png)
 
-Use this dialog to add new open timeslots for manual scheduled experiments. You can use it anytime, even after the experiment has started and other timeslots arre already taken.
+Use this dialog to add new open timeslots for manual scheduled experiments. You can use it anytime, even after the experiment has started and other timeslots are already taken.
 
 
 ## 4.2 Managing participants
+In order to view, modify or remove participant data of an experiment, hover your mouse cursor over the menu entry _"Versuchspersonen"_. The menu will have entries for viewing only participants of specific experiments (filtered list). If you instead click on the menu entry _"Versuchspersonen"_ itself, a table showing all participants regardless of the experiment is shown (unfiltered):
+
+![view participant list](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/view_participant_list.png)
+
+This list has exactly the same functionality as the participant list which you can reach through the _"Administration"_ menu (tab _"Versuchspersonen"_). Please refer to the previous chapter for a detailed explanation of your possibilities here.
+
+
 ## 4.3 Managing rooms
+CORTEX offers also a room management. This is relevant only for automatic scheduling mode. If you selected manual scheduling mode, the room data will have absolutely no effect on your experiment and you can disregard it in that case. Hover your mouse cursor over the menu entry _"Labore"_ to either view or edit existing rooms or add a new one.
+
+![edit room details](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_room_details.png)
+
+This image shows the view for adding or editing a room to **CORTEX**. You can give your room a name, specify an address, room rumber and room capacity in form of amount of work spaces available (_"Anzahl der Arbeitsplätze"_). The amount of work spaces in this room as effect on the amount of timeslots the automatic scheduling mode will calculate. This means if you enter a number of for example "5" here, assign this room to an experiment in the _"Administration"_ menu, **CORTEX** will offer each timeslot in this room exactly 5 times, because it assumes that this room is capable of hosting 5 participants at the same time. The checkbox labeled _"Aktiviert"_ controls if this room is active or not. In case its not active, no timeslots will be offered for it to new participants. Changes to this form will be saved upon clicking the button on the bottom of the page.
+There is another very important tab for rooms, labeled _"Öffnugnszeiten"_. Here you specify the "working hours" of a room, meaning the times when someone sits there and waits for participants. "Working hours" are specified in a timetable like view which looks like the following:
+
+![edit room working hours](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_room_working_hours.png)
+
