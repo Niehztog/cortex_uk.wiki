@@ -116,10 +116,23 @@ Once you are done with specificating your new experiment, click the button _"Exp
 
 ![edit experiment - overview](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_experiment_overview.png)
 
+After successfully adding your new experiment, the view for editing experiment details (see image above) will display. You can return here anytime by hovering your mousecursor over "Administration" in the menu bar and then clicking on your experiment's name. In this view you can review or make modifications to the experiment settings you entered while adding your experiment by clicking the button _"Bearbeiten"_. The meaning of all options on this site has already been explained in the previous chapter. There are however two important buttons on top of this view: _"Aktivieren"_ and _"Löschen"_.
+In order to publish your experiment on CORTEX so that participants can see, access and signup for it, you will have to click the _"Aktivieren"_ button. You can pause signup at any time later by clicking the _"Deaktivieren"_ button, which will appear instead once it has been activated.
+By clicking the _"Löschen"_ button the experiment will vanish and completely disappear from the system. You might want to click this button after data acquisition has been finished. And even then it is not necessary to remove your experiment from **CORTEX**. You might aswell just leave it there for future review.
+
 
 ![edit experiment - participants](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_experiment_participants.png)
 
+The above image shows a list of all signed up participants for a single experiment. You can reach it by clicking the tab labeled _"Versuchspersonen"_ from the view for editing experiment details (previous chapter).
+The dropdown with the number in the upper left corner of the table controls how many entries are displayed per page. By clicking the column headings all table entries will be sorted according to their value in this column. In case you are looking for a specific entry you can enter the participants name, emailadress or choose the date of this appointment in one of the three empty boxes on the bottom of each column. Those are called "filter fields". On the bottom right of the table there is a navigaton bar consisting of a few buttons, allowing you to navigate through pages of the list.
+In the first column, left to each participant's name, there is a small checbox. By checking one or multiple of these checkboxes and clicking one of the two buttons on the bottom of the page - _"Löschen"_ and _"E-Mail"_, you will either delete the selected participants data completely or send them an E-Mail. In the second case a small dialog box will open up, asking you to compose the E-Mail. Here you can aswell use placeholders, as already explained above.
+If you click on a table row, the following dialog box presenting all data regarding the selected participant will display:
 
+![edit participant details](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_participant_details.png)
+
+You can view, edit and delete the participant's the data here. In case someone requests to reschedule his appointment, you can select another timeslot in the dropdown box labeled _"Termin"_.
+
+The following image shows an overview over all timeslots and signups for the current experiment. You can reach it by clicking on the thrid tab labelled _"Termine"_.
 ![edit experiment - time slots and signups](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_experiment_timeslots_and_signups.png)
 
 
