@@ -101,7 +101,7 @@ This image shows the manual scheduling options. You are asked to specify this th
 * How many participants can participate simultaneously at the same time (_"Max. Zahl an VPs pro Session"_).
 
 Depending on the choices you make here, manual time slots will be inserted for the experiment. This "manual" time slots are independent of any room or working hours you might have configured. They give you more detailed control over the time slots you wish to offer. After you have saved your new experiment, the created manual timeslots will be visible in the tab _"Termine"_ in the administration details view of the experiment.
-
+**Important:** Is is highly recommended to **not** change the scheduling option after timeslots are occupied. This would "mix" both scheduling options and CORTEX would probably not be able to handle this situation properly.
 
 ![add experiment - participant data](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/add_experiment_participant_data.png)
 
@@ -136,7 +136,13 @@ The following image shows an overview over all timeslots and signups for the cur
 ![edit experiment - time slots and signups](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_experiment_timeslots_and_signups.png)
 
 There are a few buttons for adapting the view of the timetable available. With the two small arrows in the upper left corner you can navigate forward and backwards in time. The three buttons in the upper right corner control whether you see a whole month, a whole week or just one day. Timeslots in this timetable view are not clickable. Depending on the scheduling option you've set for the experiment (automatic or manual), this timetable will show either only signups (automatic scheduling) or manually added timeslots (open or occupied, manual scheduling)
-Below the timetable you will see a textual representation of all timeslots and signups. Only automatically allocated appointments will have a location in the column _"Ort"_. Signups for manually created timeslots dn't have a location assigned.
+Below the timetable you will see a textual representation of all timeslots and signups. Only automatically allocated appointments will have a location in the column _"Ort"_. Signups for manually created timeslots don't have a locations assigned. Each row in this table represents a timeslot. You will see the date, time and a list of signed up participants for that timeslot.
+By clicking the "E-Mail" button you can send an E-Mail message to all participants for that timeslot simultaneously. This is useful for example in case you need to cancel a timeslot and revoke the appointments. The button "Ändern" alows you to modify time and date of a timeslot. The button "Löschen" will completely remove the timeslot and all signups for it. Please be aware that CORTEX will not inform the participants of a timeslot when you delete it or change time or date. You need to take care of the communication yourself.
+In case you selected the manual scheduling option for your experiment, another button will appear below the table labeled _"Termin hinzufügen"_. Clicking on it will reveal the following dialog box:
+
+![add manual timeslot](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/add_manual_timeslot.png)
+
+Use this dialog to add new open timeslots for manual scheduled experiments. You can use it anytime, even after the experiment has started and other timeslots arre already taken.
 
 
 ## 4.2 Managing participants
