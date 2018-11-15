@@ -163,3 +163,10 @@ There is another very important tab for rooms, labeled _"Öffnugnszeiten"_. Here
 
 ![edit room working hours](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_room_working_hours.png)
 
+The timetable here can be navigated as you already know it from the timeslot / signup timetables. The checkbox on the bottom controls whether signups should be displayed in small yellow boxes aswell (see image). The larger blue boxes are the room working hours. Only those can be added or modified by you. You can add "working hours" by clicking and dragging your mouse somewhere inside the timetable. The resulting blue boxes can be moved by "dran and drop". You can only specify working hours on a daily basis. Regular working hours or series of working hours aren ot supported so far. In case you wish to add working hours for the upcoming weeks you have to navigate to the next weeks by using the small arrow pointing to the right in the upper left corner of the timetable. Click the buttom _"Labor ändern"_ on the bottom left in order to save the working hours for that room.
+
+![view room experiment associations](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/view_room_experiment_associations.png)
+
+This iage shows the last tab of the room editing pages labeled _"Experimente"_. Nothing can be changed here. This view merely shows a li st of all experiments who currently have this room assigned. By clicking on the experiment name you can navigate directly to the administration page of the experiment.
+
+I hope this guide shed a little light on the ideas how **CORTEX** should be used. In some places the user interface might not be optimal. In case you have any improvement ideas, suggestions or questions regarding **CORTEX** or this guide, please do not hesitate to contact the me - the author.
