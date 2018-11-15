@@ -154,7 +154,7 @@ This list has exactly the same functionality as the participant list which you c
 
 
 ## 4.3 Managing rooms
-CORTEX offers also a room management. This is relevant only for automatic scheduling mode. If you selected manual scheduling mode, the room data will have absolutely no effect on your experiment and you can disregard it in that case. Hover your mouse cursor over the menu entry _"Labore"_ to either view or edit existing rooms or add a new one.
+CORTEX offers also a room management. This is relevant only for automatic scheduling mode. If you selected manual scheduling mode, the room data will have absolutely no effect on your experiment and you can disregard it in that case. Hover your mouse cursor over the menu entry _"Labore"_ to either view, delete or edit existing rooms or add a new one.
 
 ![edit room details](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_room_details.png)
 
