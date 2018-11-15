@@ -1,3 +1,23 @@
+**Table of contents**
+1 Introduction
+2 Feature overview
+3 Public pages for participants
+3.1 Main screen
+3.2 Experiment details
+3.3 Experiment signup form
+4 Hidden pages for administration
+4.1 Managing experiments
+4.1.1 Adding a new experiment
+4.1.2 Editing an existing experiment
+4.1.3 Managing an experiment's participants
+4.1.4 Managing an experiment's timetable
+4.2 Managing participants
+4.3 Managing rooms
+4.3.1 Adding or editing a room
+4.3.2 Managing a room's working hours
+4.3.3 Viewing all experiments assigned to a room
+5 Conclusion
+
 # 1 Introduction
 Welcome to the **CORTEX project** and thank you for your interest in learning more about it. In this small introduction I will give a short overview over the main purpose this software serves and the main software functionalities.
 **"CORTEX"** is an abbreviation for **"COmputer-aided Registration Tool for EXperiments"**. With **CORTEX** you offer potential participants a platform for signing up as a testperson for your scientific experiments. **CORTEX** is designed to assist you in presenting short descriptions of your experiments, offering a timetable where potential participants can choose their best suiting timeslots for participation and with basic E-Mail communication with your participants.
@@ -114,12 +134,16 @@ The dropdown contains only of two options: an empty line and a line with a star.
 Once you are done with specificating your new experiment, click the button _"Experiment hinzufügen"_ on the bottom of the page. The new experiment will then be saved. However, it will not be shown to site visitors until it is enabled, as explained in the following section.
 
 
+4.1.2 Editing an existing experiment
+
 ![edit experiment - overview](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_experiment_overview.png)
 
 After successfully adding your new experiment, the view for editing experiment details (see image above) will display. You can return here anytime by hovering your mousecursor over "Administration" in the menu bar and then clicking on your experiment's name. In this view you can review or make modifications to the experiment settings you entered while adding your experiment by clicking the button _"Bearbeiten"_. The meaning of all options on this site has already been explained in the previous chapter. There are however two important buttons on top of this view: _"Aktivieren"_ and _"Löschen"_.
 In order to publish your experiment on CORTEX so that participants can see, access and signup for it, you will have to click the _"Aktivieren"_ button. You can pause signup at any time later by clicking the _"Deaktivieren"_ button, which will appear instead once it has been activated.
 By clicking the _"Löschen"_ button the experiment will vanish and completely disappear from the system. You might want to click this button after data acquisition has been finished. And even then it is not necessary to remove your experiment from **CORTEX**. You might aswell just leave it there for future review.
 
+
+4.1.3 Managing an experiment's participants
 
 ![edit experiment - participants](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_experiment_participants.png)
 
@@ -131,6 +155,9 @@ If you click on a table row, the following dialog box presenting all data regard
 ![edit participant details](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_participant_details.png)
 
 You can view, edit and delete the participant's the data here. In case someone requests to reschedule his appointment, you can select another timeslot in the dropdown box labeled _"Termin"_.
+
+
+4.1.4 Managing an experiment's timetable
 
 The following image shows an overview over all timeslots and signups for the current experiment. You can reach it by clicking on the thrid tab labelled _"Termine"_.
 ![edit experiment - time slots and signups](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_experiment_timeslots_and_signups.png)
@@ -156,17 +183,27 @@ This list has exactly the same functionality as the participant list which you c
 ## 4.3 Managing rooms
 CORTEX offers also a room management. This is relevant only for automatic scheduling mode. If you selected manual scheduling mode, the room data will have absolutely no effect on your experiment and you can disregard it in that case. Hover your mouse cursor over the menu entry _"Labore"_ to either view, delete or edit existing rooms or add a new one.
 
+### 4.3.1 Adding or editing a room
+
 ![edit room details](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_room_details.png)
 
 This image shows the view for adding or editing a room to **CORTEX**. You can give your room a name, specify an address, room rumber and room capacity in form of amount of work spaces available (_"Anzahl der Arbeitsplätze"_). The amount of work spaces in this room as effect on the amount of timeslots the automatic scheduling mode will calculate. This means if you enter a number of for example "5" here, assign this room to an experiment in the _"Administration"_ menu, **CORTEX** will offer each timeslot in this room exactly 5 times, because it assumes that this room is capable of hosting 5 participants at the same time. The checkbox labeled _"Aktiviert"_ controls if this room is active or not. In case its not active, no timeslots will be offered for it to new participants. Changes to this form will be saved upon clicking the button on the bottom of the page.
+
+
+### 4.3.2 Managing a room's working hours
+
 There is another very important tab for rooms, labeled _"Öffnugnszeiten"_. Here you specify the "working hours" of a room, meaning the times when someone sits there and waits for participants. "Working hours" are specified in a timetable like view which looks like the following:
 
 ![edit room working hours](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/edit_room_working_hours.png)
 
 The timetable here can be navigated as you already know it from the timeslot / signup timetables. The checkbox on the bottom controls whether signups should be displayed in small yellow boxes aswell (see image). The larger blue boxes are the room working hours. Only those can be added or modified by you. You can add "working hours" by clicking and dragging your mouse somewhere inside the timetable. The resulting blue boxes can be moved by "dran and drop". You can only specify working hours on a daily basis. Regular working hours or series of working hours aren ot supported so far. In case you wish to add working hours for the upcoming weeks you have to navigate to the next weeks by using the small arrow pointing to the right in the upper left corner of the timetable. Click the buttom _"Labor ändern"_ on the bottom left in order to save the working hours for that room.
 
+
+### 4.3.3 Viewing all experiments assigned to a room
+
 ![view room experiment associations](https://raw.githubusercontent.com/Niehztog/cortex_uk/master/docs/wiki_images/view_room_experiment_associations.png)
 
 This iage shows the last tab of the room editing pages labeled _"Experimente"_. Nothing can be changed here. This view merely shows a li st of all experiments who currently have this room assigned. By clicking on the experiment name you can navigate directly to the administration page of the experiment.
 
+# 5 Conclusion
 I hope this guide shed a little light on the ideas how **CORTEX** should be used. In some places the user interface might not be optimal. In case you have any improvement ideas, suggestions or questions regarding **CORTEX** or this guide, please do not hesitate to contact the me - the author.
